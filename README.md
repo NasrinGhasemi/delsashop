@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# دلسا — پیشرفت پروژه
 
-## Getting Started
+## گام ۱ ✅ — محیط کار و RTL
 
-First, run the development server:
+### اهداف
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- [ ] Node.js + npm
+- [ ] پروژهٔ Next.js
+- [ ] فارسی و RTL
+- [ ] فونت محلی
+- [ ] GitHub
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### کار انجامشده
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Node.js v22.22.0 + npm v10.9.4
+- `npx create-next-app@latest` با:
+  - TypeScript ✅
+  - ESLint ✅
+  - Tailwind CSS ✅
+  - App Router ✅
+  - src/ directory ✅
+- فونت Vazirmatn از `public/fonts/` لود میشود
+- صفحهٔ اصلی فارسی و راستبهچپ
+- GitHub: https://github.com/NasrinGhasemi/delsashop
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### فایلهای اصلی
 
-## Learn More
+- `src/app/layout.tsx` — قالب کلی
+- `src/app/globals.css` — استایلهای سراسری و فونت
+- `src/app/page.tsx` — صفحهٔ اصلی
+- `public/fonts/` — 11 وزن فونت Vazirmatn
 
-To learn more about Next.js, take a look at the following resources:
+### نکات یادگرفتهشده
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. `export default` یعنی تابع اصلی فایل
+2. `className` از Tailwind میآید
+3. `dir="rtl"` برای راستبهچپ
+4. فونت محلی = سریع + بدون وابستگی CDN
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## گام ۲ ⏳ — JavaScript و TypeScript اساسی
